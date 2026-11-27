@@ -1,19 +1,19 @@
 /* LiNav: License Finder
    Layout and look follow the Syracuse Data Storage Finder.
    Written from scratch; colors and proportions matched from screenshots.
-   Two color schemes: Creative Commons = dark navy (#181836), open source = teal. */
+   Two color schemes: Creative Commons = purple (#5c358d), open source = teal. */
 
 :root {
   --navy: #000e54;
   --slate: #8087aa;
-  --orange: #181836;      /* page title (was orange; name kept so the rest of the file still works) */
+  --orange: #5c358d;      /* page title (was orange; name kept so the rest of the file still works) */
   --text: #000000;        /* all body and link text */
   --line: #d9d9d9;
   --tint: #f8f4fc;
 
   /* Creative Commons scheme */
-  --cc: #181836;
-  --cc-tint: #eeeef5;
+  --cc: #5c358d;
+  --cc-tint: #f1ecf7;
   /* Open source scheme */
   --os: #00667a;
   --os-tint: #e6f3f5;
