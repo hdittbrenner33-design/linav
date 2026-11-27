@@ -1,18 +1,19 @@
 /* LiNav: License Finder
    Layout and look follow the Syracuse Data Storage Finder.
    Written from scratch; colors and proportions matched from screenshots.
-   Two color schemes: Creative Commons = orange/rust, open source = teal. */
+   Two color schemes: Creative Commons = dark navy (#181836), open source = teal. */
 
 :root {
   --navy: #000e54;
   --slate: #8087aa;
-  --orange: #e56a25;      /* page title */
+  --orange: #181836;      /* page title (was orange; name kept so the rest of the file still works) */
+  --text: #000000;        /* all body and link text */
   --line: #d9d9d9;
   --tint: #f8f4fc;
 
   /* Creative Commons scheme */
-  --cc: #c2461a;
-  --cc-tint: #fbf1ea;
+  --cc: #181836;
+  --cc-tint: #eeeef5;
   /* Open source scheme */
   --os: #00667a;
   --os-tint: #e6f3f5;
@@ -29,11 +30,11 @@ html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 body {
-  margin: 0; background: #fff; color: var(--navy);
+  margin: 0; background: #fff; color: var(--text);
   font-family: var(--font-sans); font-size: 1.125rem; line-height: 1.5;
 }
 
-a { color: var(--navy); text-underline-offset: .2em; }
+a { color: var(--text); text-underline-offset: .2em; }
 a:hover { color: var(--cc); }
 code { font-size: .9em; background: var(--tint); padding: .05rem .35rem; border-radius: .2rem; }
 
@@ -82,7 +83,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
   display: inline-block; cursor: pointer; text-align: center; text-decoration: none;
   font: inherit; font-size: 1.25rem; line-height: 1.2;
   padding: .85rem 1.75rem; background: #fff; border: 3px solid var(--navy);
-  color: var(--navy); border-radius: .15rem;
+  color: var(--text); border-radius: .15rem;
 }
 .btn:hover { background: var(--navy); color: #fff; }
 .btn-orange { border-color: var(--accent, var(--cc)); color: var(--accent, var(--cc)); }
@@ -90,7 +91,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 
 .link-btn {
   background: none; border: 0; padding: 0; margin: .15rem 0 0; cursor: pointer;
-  font: inherit; font-size: 1rem; color: var(--navy); text-decoration: underline; text-underline-offset: .2em;
+  font: inherit; font-size: 1rem; color: var(--text); text-decoration: underline; text-underline-offset: .2em;
 }
 .link-btn:hover { color: var(--cc); }
 
@@ -145,7 +146,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 
 .license-card {
   display: flex; flex-direction: column; gap: .6rem; min-height: 13rem; padding: 1.4rem 1.25rem;
-  text-align: left; font: inherit; color: var(--navy); cursor: pointer;
+  text-align: left; font: inherit; color: var(--text); cursor: pointer;
   background: #fff; border: 3px solid var(--fam); border-radius: .8rem;
   animation: fade-in .3s ease;
 }
@@ -188,7 +189,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 .compare-table tbody tr:nth-child(even) th[scope="row"],
 .compare-table tbody tr:nth-child(even) td { background: var(--fam-tint); }
 .compare-table ul { margin: 0; padding-left: 1.2rem; }
-.compare-table a { color: var(--navy); }
+.compare-table a { color: var(--text); }
 .th-note { display: block; font-size: .9rem; font-weight: 400; }
 
 /* ---------- Footer ---------- */
