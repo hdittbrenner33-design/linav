@@ -17,7 +17,7 @@
           "family": "cc"
         }
       ],
-      "helper_info": "Open source licenses are designed for software and code. Creative Commons licenses are designed for writing, art, music, film, and similar creative work, and are not recommended for software.<br><br>Your answer decides which licenses and questions appear."
+      "helper_info": "Open source licenses are designed for software and code. Creative Commons licenses are designed for writing, art, music, film, and similar creative works. Creative Commons licenses are not recommended for software.<br><br>Your answer decides which licenses and questions appear."
     },
     {
       "id": "cc-credit",
